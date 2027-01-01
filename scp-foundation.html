@@ -1420,6 +1420,17 @@
       return { root, pelvis, chest, head, armL, armR, legL, legR, dizzyRing, shieldMesh };
     }
 
+    function build3DPropMesh(propType, mat) {
+      const g = new THREE.Group();
+      const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.16, 1), mat);
+      const ring = new THREE.Mesh(
+        new THREE.TorusGeometry(0.22, 0.032, 8, 20),
+        new THREE.MeshBasicMaterial({ color: 0xef4444, transparent: true, opacity: 0.85 })
+      );
+      g.add(core, ring);
+      return g;
+    }
+
     function animate3DRig(rig, pose, time, prog, facing = 1, isDizzy = false, podiumSpinAngle = null) {
       rig.pelvis.position.set(0, 0.94, 0);
       rig.pelvis.rotation.set(0, 0, 0);

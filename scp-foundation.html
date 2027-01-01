@@ -1138,6 +1138,7 @@
       return url;
     }
     BLOGGERS.forEach(b => { BLOGGER_PHOTOS[b.id] = { card: getSCPPortraitURL(b) }; });
+    function preloadAllPhotos() { return Promise.resolve(); }
 
     // =========================================================================
     // 3. CUSTOM PROCEDURAL 3D SCP CREATURE MODEL BUILDER (18 BONES + ANOMALIES)
@@ -3217,7 +3218,7 @@
       return 'Тяжеловес';
     }
 
-    function getSCPPortraitURL(cfg) {
+    function generateDefaultCustomCard(cfg) {
       const cv = document.createElement('canvas');
       cv.width = 160; cv.height = 160;
       const c = cv.getContext('2d');

@@ -2904,6 +2904,8 @@
       lastTs = now;
       const t = now / 1000;
 
+      if (creatorPodium && !document.getElementById('creator-modal').classList.contains('hidden')) creatorPodium.render(t, dt);
+
       if (state.screen === 'select') {
         if (podium1) podium1.render(t, dt);
         if (podium2) podium2.render(t + 0.4, dt);

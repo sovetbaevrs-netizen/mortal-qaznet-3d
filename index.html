@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MORTAL QAZNET 3D & MORTAL SCP 3D — 3D Файтинг Арена</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 25% 15%, rgba(245, 158, 11, 0.22), transparent 50%),
+        radial-gradient(circle at 75% 85%, rgba(220, 38, 38, 0.24), transparent 50%),
+        #07090d;
+      color: #f4f4f5;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .wrap { max-width: 960px; width: 100%; text-align: center; }
+    h1 {
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .gold { color: #fbbf24; text-shadow: 0 2px 16px rgba(245, 158, 11, 0.45); }
+    .red { color: #f87171; text-shadow: 0 2px 16px rgba(220, 38, 38, 0.5); }
+    .sub { color: #a1a1aa; font-size: 15px; margin-bottom: 32px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(24, 27, 36, 0.96), rgba(11, 13, 19, 0.98));
+      border: 2px solid rgba(245, 158, 11, 0.35);
+      border-radius: 18px;
+      padding: 26px 22px;
+      text-align: left;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #fbbf24;
+      box-shadow: 0 16px 38px rgba(245, 158, 11, 0.2);
+    }
+    .card.scp { border-color: rgba(239, 68, 68, 0.45); }
+    .card.scp:hover {
+      border-color: #ef4444;
+      box-shadow: 0 16px 38px rgba(239, 68, 68, 0.24);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16);
+      color: #fbbf24;
+      width: fit-content;
+    }
+    .card.scp .badge { background: rgba(239, 68, 68, 0.18); color: #f87171; }
+    .card h2 { font-size: 22px; font-weight: 900; }
+    .card p { font-size: 14px; color: #d4d4d8; line-height: 1.5; flex: 1; }
+    .cta {
+      margin-top: 8px;
+      display: inline-block;
+      text-align: center;
+      font-weight: 900;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #d97706, #92400e);
+      color: #fff;
+      border: 1px solid #fde047;
+    }
+    .card.scp .cta {
+      background: linear-gradient(180deg, #dc2626, #7f1d1d);
+      border-color: #f59e0b;
+    }
+    .foot { margin-top: 28px; font-size: 13px; color: #71717a; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>MORTAL <span class="gold">QAZNET 3D</span> &amp; <span class="red">SCP 3D</span></h1>
+    <p class="sub">3D WebGL-файтинги в стиле Mortal Kombat · Башни против ИИ · Русская озвучка · Конструктор своих бойцов</p>
+
+    <div class="grid">
+      <a class="card" href="./qazaq-bloggers.html">
+        <span class="badge">🇰🇿 24 Блогера + Конструктор</span>
+        <h2>MORTAL QAZNET 3D</h2>
+        <p>Битва 24 хайповых блогеров Казахстана (Хома, Жека Fatbelly, Сека, Сабуров, Хан Ата, Дикий Данияр, Мурат Абдильда, Брат Сани, Апачи и др.) с реальными фото на 3D-моделях, 5 башнями МК и встроенным конструктором своего бойца.</p>
+        <span class="cta">🥊 Играть в Битву Блогеров</span>
+      </a>
+
+      <a class="card scp" href="./scp-foundation.html">
+        <span class="badge">☢️ 12 Объектов SCP + Конструктор</span>
+        <h2>MORTAL SCP 3D</h2>
+        <p>Битва питомцев и аномалий Фонда SCP: SCP-173, SCP-096, SCP-682, SCP-049, SCP-106, SCP-999, SCP-939, SCP-1471, SCP-035, SCP-076-2, SCP-3008-2 и Босс SCP-001 Страж Врат. 4 башни содержания и конструктор своего SCP!</p>
+        <span class="cta">☢️ Играть в Битву Фонда SCP</span>
+      </a>
+    </div>
+
+    <div class="foot">Управление ПК: WASD / Стрелки · J — Рука · K — Нога · L — Блок · U — Спец · I — X-Ray / Фаталити · Space — Рывок</div>
+  </div>
+</body>
+</html>

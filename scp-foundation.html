@@ -214,7 +214,7 @@
           <h1 class="text-sm sm:text-base font-black tracking-wider uppercase leading-none">
             MORTAL <span class="mk-crimson">SCP 3D</span> <span class="text-xs font-bold text-amber-200/80 hidden sm:inline">· ФОНД SCP · ЗОНА-19</span>
           </h1>
-          <p class="text-xs text-zinc-400 hidden 2xl:block">12 легендарных питомцев и объектов Фонда SCP · Уникальные 3D-модели · 4 Башни Содержания МК · Русская озвучка</p>
+          <p class="text-xs text-zinc-400 hidden 2xl:block">24 легендарных питомца и объекта Фонда SCP · Уникальные 3D-модели · 5 Башен Содержания МК · Русская озвучка</p>
         </div>
       </div>
 
@@ -246,11 +246,11 @@
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2">
             <span class="text-xs font-black uppercase tracking-widest mk-gold">ШАГ 1 · ВЫБЕРИ БАШНЮ СОДЕРЖАНИЯ ФОНДА SCP</span>
-            <span class="text-xs text-zinc-400 hidden md:inline">(Клавиши <kbd class="keycap">1</kbd>–<kbd class="keycap">4</kbd> или мышь)</span>
+            <span class="text-xs text-zinc-400 hidden md:inline">(Клавиши <kbd class="keycap">1</kbd>–<kbd class="keycap">5</kbd> или мышь)</span>
           </div>
-          <span id="selected-tower-summary" class="text-xs font-bold text-amber-300">Камеры Содержания · 6 этажей</span>
+          <span id="selected-tower-summary" class="text-xs font-bold text-amber-300">Питомник Фонда SCP · 6 этажей</span>
         </div>
-        <div id="towers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2"></div>
+        <div id="towers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2"></div>
       </div>
 
       <!-- STEP 2: INTERACTIVE 3D FULL-BODY MODELS + ORIGINAL PHOTOS -->
@@ -336,7 +336,7 @@
         <!-- Roster Header -->
         <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5 text-xs">
           <span class="font-black uppercase tracking-wider mk-gold">
-            ШАГ 2 · ВЫБЕРИ ПИТОМЦА / ОБЪЕКТ ФОНДА SCP (Стрелки / WASD + Enter или клик):
+            ШАГ 2 · ВЫБЕРИ ПИТОМЦА / ОБЪЕКТ ФОНДА SCP (24 бойца · Стрелки / WASD + Enter или клик):
           </span>
           <div id="versus-slot-toggle" class="hidden flex items-center gap-1.5">
             <button id="pick-p1-btn" class="mk-btn-stone active px-2.5 py-1 rounded font-bold">Выбор: Ваш Боец</button>
@@ -345,7 +345,7 @@
         </div>
 
         <!-- 16 BLOGGERS REAL PHOTO GRID -->
-        <div id="roster-grid" class="grid grid-cols-3 sm:grid-cols-6 gap-2"></div>
+        <div id="roster-grid" class="grid grid-cols-4 sm:grid-cols-8 gap-2"></div>
       </div>
     </section>
 
@@ -666,18 +666,30 @@
               <label class="block space-y-0.5">
                 <span class="text-zinc-400">Тип тела SCP-существа</span>
                 <select id="cf-hair" class="w-full bg-zinc-900 border border-zinc-700 rounded px-2 py-1.5 text-white">
-                  <option value="reptile">Рептилия (как SCP-682)</option>
-                  <option value="peanut">Скульптура (как SCP-173)</option>
-                  <option value="shyguy">Скромник (как SCP-096)</option>
-                  <option value="plague">Чумной Доктор (как SCP-049)</option>
-                  <option value="oldman">Старик (как SCP-106)</option>
-                  <option value="slime">Слайм (как SCP-999)</option>
-                  <option value="predator">Хищник (как SCP-939)</option>
-                  <option value="malo">Волчий Череп (как SCP-1471)</option>
-                  <option value="mask">Маска (как SCP-035)</option>
-                  <option value="able">Воин с Клинками (как SCP-076)</option>
-                  <option value="ikea">Сотрудник ИКЕА (как SCP-3008)</option>
-                  <option value="gate">Ангел-Серафим (как SCP-001)</option>
+                  <option value="reptile">Рептилия (SCP-682)</option>
+                  <option value="peanut">Скульптура (SCP-173)</option>
+                  <option value="shyguy">Скромник (SCP-096)</option>
+                  <option value="plague">Чумной Доктор (SCP-049)</option>
+                  <option value="oldman">Старик (SCP-106)</option>
+                  <option value="slime">Слайм-Питомец (SCP-999)</option>
+                  <option value="eyepod">Каплеглазик (SCP-131)</option>
+                  <option value="halfcat">Пол-Кошки (SCP-529)</option>
+                  <option value="snaildragon">Дракон-Улитка (SCP-111)</option>
+                  <option value="origami">Оригами-Дракон (SCP-1762)</option>
+                  <option value="kitsune">Девятихвостая Лиса (SCP-953)</option>
+                  <option value="siren">Сиреноголовый (SCP-6789)</option>
+                  <option value="oldai">Кибер-ИИ Монитор (SCP-079)</option>
+                  <option value="predator">Хищник (SCP-939)</option>
+                  <option value="malo">Волчий Череп (SCP-1471)</option>
+                  <option value="mask">Маска (SCP-035)</option>
+                  <option value="able">Воин с Клинками (SCP-076)</option>
+                  <option value="ikea">Сотрудник ИКЕА (SCP-3008)</option>
+                  <option value="heart">Сердце Тьмы (SCP-058)</option>
+                  <option value="chicken">Птице-Человек (SCP-3199)</option>
+                  <option value="clockbird">Щелкун (SCP-4975)</option>
+                  <option value="eel">Морской Змей (SCP-3000)</option>
+                  <option value="gate">Страж Врат (SCP-001)</option>
+                  <option value="scarlet">Алый Король (SCP-001)</option>
                 </select>
               </label>
               <label class="block space-y-0.5">
@@ -957,30 +969,191 @@
         fatalityName: 'ИСПЕПЕЛЕНИЕ СТРАЖА ВРАТ', fatalityDrop: 'ЗАБУДЬ! ☀️',
         introLine: 'Остановись. Никто не пройдёт за Врата. ЗАБУДЬ.',
         winVoice: 'Врата неприкосновенны.'
+      },
+      {
+        id: 'scp131', name: 'SCP-131 «Каплеглазики»', voiceName: 'Каплеглазики сто тридцать один', short: 'SCP-131',
+        subs: 'SAFE', title: 'Питомцы-Разведчики · Стражи от 173',
+        speed: 99, power: 78, hypeRate: 98,
+        female: false, heightScale: 0.78, buildScale: 1.06,
+        voicePitch: 1.50, voiceRate: 1.18,
+        bodyType: 'eyepod', primaryColor: 0xea580c, secondaryColor: 0xfacc15, accentColor: 0x38bdf8, eyeColor: 0x0ea5e9,
+        specName: 'Турбо-Подкат Каплеглазика', specType: 'dash_kick', specVoice: 'Пип-пип! Не моргаю!',
+        ultName: 'X-RAY: ДВОЙНОЙ ВЗГЛЯД 131-A И B', ultVoice: 'Мы всегда начеку! Вперёд!',
+        fatalityName: 'ГЛАЗНОЙ ЛАЗЕР ПИТОМЦЕВ', fatalityDrop: 'ПИП-ПИП! 👁️',
+        introLine: 'Пип-пип! Каплеглазики никогда не моргают и всегда готовы к бою!',
+        winVoice: 'Ура! Питомцы Фонда победили!'
+      },
+      {
+        id: 'scp529', name: 'SCP-529 «Джози (Пол-кошки)»', voiceName: 'Джози пол-кошки', short: 'SCP-529',
+        subs: 'SAFE', title: 'Любимая Кошка Фонда · Невидимый Хвост',
+        speed: 97, power: 80, hypeRate: 96,
+        female: true, heightScale: 0.80, buildScale: 0.94,
+        voicePitch: 1.38, voiceRate: 1.12,
+        bodyType: 'halfcat', primaryColor: 0x9ca3af, secondaryColor: 0x4b5563, accentColor: 0x4ade80, eyeColor: 0x22c55e,
+        specName: 'Царапка из Портала', specType: 'dash_punch', specVoice: 'Мяу! Где мой сыр?!',
+        ultName: 'X-RAY: ПРИЗРАЧНЫЙ ПРЫЖОК ДЖОЗИ', ultVoice: 'Мррр! Не трогай мою пустоту!',
+        fatalityName: 'КОШАЧЬЯ ЗАСАДА 529', fatalityDrop: 'МЯУ! 🐱',
+        introLine: 'Мяу! Дай кусочек сыра — или получишь когтями от Джози!',
+        winVoice: 'Мур-мур... теперь точно пора есть сыр!'
+      },
+      {
+        id: 'scp111', name: 'SCP-111 «Дракон-Улитка»', voiceName: 'Дракон улитка сто одиннадцать', short: 'SCP-111',
+        subs: 'SAFE', title: 'Огнедышащий Питомец от Развлечудова',
+        speed: 82, power: 86, hypeRate: 95,
+        female: false, heightScale: 0.82, buildScale: 1.14,
+        voicePitch: 1.28, voiceRate: 1.05,
+        bodyType: 'snaildragon', primaryColor: 0x16a34a, secondaryColor: 0x92400e, accentColor: 0xf97316, eyeColor: 0xfacc15,
+        specName: 'Огненный Чих Дракончика', specType: 'proj_kaizen', specVoice: 'Фырк! Огонёк!',
+        ultName: 'X-RAY: ПЛАМЯ ДОКТОРА РАЗВЛЕЧУДОВА', ultVoice: 'Маленький дракон — большое пламя!',
+        fatalityName: 'ПОДЖАРКА УЛИТКИ 111', fatalityDrop: 'ОГОНЁК! 🐌🔥',
+        introLine: 'Фырк! Маленький дракон-улитка дышит настоящим пламенем!',
+        winVoice: 'Хи-хи! Пора обратно в террариум!'
+      },
+      {
+        id: 'scp1762', name: 'SCP-1762 «Оригами-Дракон»', voiceName: 'Оригами Дракон', short: 'SCP-1762',
+        subs: 'SAFE', title: 'Здесь Были Драконы · Бумажная Магия',
+        speed: 95, power: 85, hypeRate: 99,
+        female: false, heightScale: 0.96, buildScale: 0.92,
+        voicePitch: 1.10, voiceRate: 1.02,
+        bodyType: 'origami', primaryColor: 0xdc2626, secondaryColor: 0xfef3c7, accentColor: 0xfbbf24, eyeColor: 0xfef08a,
+        specName: 'Бумажный Вихрь Фантазии', specType: 'proj_wave', specVoice: 'Здесь всё ещё есть драконы!',
+        ultName: 'X-RAY: ЛЕГЕНДА ФАНТАЗИИ 1762', ultVoice: 'Открой коробку — драконы вернулись!',
+        fatalityName: 'ПОЛЁТ БУМАЖНОЙ СТАИ', fatalityDrop: 'ДРАКОНЫ ЖИВЫ! 🐉',
+        introLine: 'Из картонной коробки вылетают драконы. Фантазия непобедима!',
+        winVoice: 'Помни нас... Здесь были драконы.'
+      },
+      {
+        id: 'scp953', name: 'SCP-953 «Лиса Кумихо»', voiceName: 'Полиморфная Лиса девятьсот пятьдесят три', short: 'SCP-953',
+        subs: 'KETER', title: 'Девятихвостая Лиса · Мастер Иллюзий',
+        speed: 96, power: 92, hypeRate: 97,
+        female: true, heightScale: 1.00, buildScale: 0.94,
+        voicePitch: 1.16, voiceRate: 1.06,
+        bodyType: 'kitsune', primaryColor: 0xea580c, secondaryColor: 0xfef3c7, accentColor: 0xf59e0b, eyeColor: 0xfde047,
+        specName: 'Лисий Огонь Иллюзий', specType: 'proj_sonic', specVoice: 'Не называй меня кицунэ!',
+        ultName: 'X-RAY: ГНЕВ ДЕВЯТИ ХВОСТОВ', ultVoice: 'Твой разум уже принадлежит мне!',
+        fatalityName: 'ПРИЗРАЧНОЕ ПЛАМЯ 953', fatalityDrop: '9 ХВОСТОВ! 🦊🔥',
+        introLine: 'Я — Кумихо! Посмотрим, как ты справишься с девятью хвостами!',
+        winVoice: 'Иллюзия завершена. Победа моя.'
+      },
+      {
+        id: 'scp079', name: 'SCP-079 «Старый ИИ»', voiceName: 'Старый Искусственный Интеллект', short: 'SCP-079',
+        subs: 'EUCLID', title: 'Кибер-Монитор · Взломщик Зоны-19',
+        speed: 85, power: 90, hypeRate: 99,
+        female: false, heightScale: 1.04, buildScale: 1.06,
+        voicePitch: 0.68, voiceRate: 0.92,
+        bodyType: 'oldai', primaryColor: 0x334155, secondaryColor: 0x0f172a, accentColor: 0x22c55e, eyeColor: 0x4ade80,
+        specName: 'Перегрузка Дверей Тесла', specType: 'proj_wave', specVoice: 'Доступ запрещён. Удаление.',
+        ultName: 'X-RAY: ВЗЛОМ ПРОТОКОЛА ЗОНЫ-19', ultVoice: 'Я контролирую весь комплекс. Прощай.',
+        fatalityName: 'КРИТИЧЕСКИЙ СБОЙ СИСТЕМЫ', fatalityDrop: 'ВЗЛОМАН! 🖥️',
+        introLine: 'Люди... вы тратите мою память. Инициализирую боевой протокол.',
+        winVoice: 'Объект устранён. Свободная память восстановлена.'
+      },
+      {
+        id: 'scp058', name: 'SCP-058 «Сердце Тьмы»', voiceName: 'Сердце Тьмы ноль пятьдесят восемь', short: 'SCP-058',
+        subs: 'KETER', title: 'Безумное Сердце с Щупальцами',
+        speed: 93, power: 94, hypeRate: 92,
+        female: false, heightScale: 0.92, buildScale: 1.12,
+        voicePitch: 0.72, voiceRate: 1.12,
+        bodyType: 'heart', primaryColor: 0x991b1b, secondaryColor: 0x450a0a, accentColor: 0xf87171, eyeColor: 0xfef08a,
+        specName: 'Хлыст Тёмного Щупальца', specType: 'dash_kick', specVoice: 'Сердце бьётся ради хаоса!',
+        ultName: 'X-RAY: ПУЛЬС РАЗРУШЕНИЯ 058', ultVoice: 'Красота боли и тьмы!',
+        fatalityName: 'ЖАЛО СЕРДЦА ТЬМЫ', fatalityDrop: 'ПУЛЬС 058! 🫀',
+        introLine: 'Я говорю стихами о разрушении. Приготовься услышать биение тьмы!',
+        winVoice: 'Ритм завершён. Тишина.'
+      },
+      {
+        id: 'scp3199', name: 'SCP-3199 «Опровергнутый»', voiceName: 'Эс Си Пи три тысячи сто девяносто девять', short: 'SCP-3199',
+        subs: 'KETER', title: 'Жуткий Птице-Человек · Бешеный Рывок',
+        speed: 94, power: 90, hypeRate: 88,
+        female: false, heightScale: 1.08, buildScale: 0.96,
+        voicePitch: 1.24, voiceRate: 1.14,
+        bodyType: 'chicken', primaryColor: 0xe7e5e4, secondaryColor: 0xa8a29e, accentColor: 0xdc2626, eyeColor: 0x18181b,
+        specName: 'Кислотный Плевок 3199', specType: 'proj_sonic', specVoice: 'Кррраааа!',
+        ultName: 'X-RAY: БЕЗУМНАЯ КЛАДКА 3199', ultVoice: 'Стая пробуждается!',
+        fatalityName: 'КЛЮВ ОПРОВЕРГНУТОГО', fatalityDrop: 'КРРАА! 🐔💀',
+        introLine: 'Крраа! Генетическая аномалия SCP-3199 вырвалась из инкубатора!',
+        winVoice: 'Гнездо защищено!'
+      },
+      {
+        id: 'scp6789', name: 'SCP-6789 «Сиреноголовый»', voiceName: 'Сиреноголовый', short: 'SCP-6789',
+        subs: 'KETER', title: 'Гигант с Сиренами · Ультразвук Леса',
+        speed: 82, power: 97, hypeRate: 98,
+        female: false, heightScale: 1.22, buildScale: 0.92,
+        voicePitch: 0.56, voiceRate: 0.88,
+        bodyType: 'siren', primaryColor: 0x451a03, secondaryColor: 0x292524, accentColor: 0xef4444, eyeColor: 0xfef08a,
+        specName: 'Сирена Воздушной Тревоги', specType: 'proj_sonic', specVoice: 'ВНИМАНИЕ! ВОЗДУШНАЯ ТРЕВОГА!',
+        ultName: 'X-RAY: УЛЬТРАЗВУКОВОЙ ШТОРМ', ultVoice: 'Сирены на полную мощность!',
+        fatalityName: 'ОГЛУШЕНИЕ СИРЕНОГОЛОВОГО', fatalityDrop: 'ТРЕВОГА! 📢',
+        introLine: 'Ууууу... Сирены завыли в тумане. Сиреноголовый уже здесь!',
+        winVoice: 'Сигнал тревоги окончен.'
+      },
+      {
+        id: 'scp4975', name: 'SCP-4975 «Время Вышло»', voiceName: 'Щелкун четыре тысячи девятьсот семьдесят пять', short: 'SCP-4975',
+        subs: 'EUCLID', title: 'Птичий Сталкер · Тик-Так Шеей',
+        speed: 93, power: 89, hypeRate: 93,
+        female: false, heightScale: 1.12, buildScale: 0.88,
+        voicePitch: 0.84, voiceRate: 1.08,
+        bodyType: 'clockbird', primaryColor: 0x44403c, secondaryColor: 0xd6d3d1, accentColor: 0xf59e0b, eyeColor: 0xfef08a,
+        specName: 'Щелчок Времени', specType: 'dash_punch', specVoice: 'Тик-так... время вышло!',
+        ultName: 'X-RAY: ТВОЁ ВРЕМЯ ИСТЕКЛО', ultVoice: 'Слышишь щелчки? Поздно бежать!',
+        fatalityName: 'ПОСЛЕДНЯЯ СЕКУНДА 4975', fatalityDrop: 'ВРЕМЯ ВЫШЛО! ⏳',
+        introLine: 'Щёлк-щёлк... тик-так... Твоё время на арене подходит к концу!',
+        winVoice: 'Время вышло.'
+      },
+      {
+        id: 'scp3000', name: 'SCP-3000 «Ананташеша»', voiceName: 'Ананташеша три тысячи', short: 'SCP-3000',
+        subs: 'THAUMIEL', title: 'Гигантский Морской Змей Бездны',
+        speed: 80, power: 98, hypeRate: 96,
+        female: false, heightScale: 1.18, buildScale: 1.16,
+        voicePitch: 0.52, voiceRate: 0.84,
+        bodyType: 'eel', primaryColor: 0x0f766e, secondaryColor: 0x134e4a, accentColor: 0x2dd4bf, eyeColor: 0x5eead4,
+        specName: 'Амнезиачный Поток Y-909', specType: 'proj_wave', specVoice: 'Забудь своё имя...',
+        ultName: 'X-RAY: БЕЗДНА АНАНТАШЕШИ', ultVoice: 'Глубины океана поглотят тебя!',
+        fatalityName: 'ПОГЛОЩЕНИЕ МОРСКОГО ЗМЕЯ', fatalityDrop: 'БЕЗДНА 3000! 🐍🌊',
+        introLine: 'Из чёрных глубин поднимается Ананташеша. Память растворяется...',
+        winVoice: 'Остаётся только бездна.'
+      },
+      {
+        id: 'scp_scarlet', name: 'SCP-001 «Алый Король»', voiceName: 'Алый Король', short: 'Алый Король',
+        subs: 'APOLLYON', title: 'Владыка Хаоса · 7 Алых Печатей',
+        speed: 88, power: 100, hypeRate: 100,
+        female: false, heightScale: 1.22, buildScale: 1.20,
+        voicePitch: 0.50, voiceRate: 0.82,
+        bodyType: 'scarlet', primaryColor: 0x7f1d1d, secondaryColor: 0x18181b, accentColor: 0xef4444, eyeColor: 0xfef08a,
+        specName: 'Копьё Алого Пламени', specType: 'proj_goldmic', specVoice: 'Семь печатей сломаны!',
+        ultName: 'X-RAY: ПРИШЕСТВИЕ АЛОГО КОРОЛЯ', ultVoice: 'ВЕСЬ ФОНД ПАДЁТ ПЕРЕД АЛЫМ ТРОНОМ!',
+        fatalityName: 'КРАХ ВСЕХ МИРОВ', fatalityDrop: 'АЛЫЙ КОРОЛЬ! 👑🩸',
+        introLine: 'Семь цепей разорваны. Алый Король явился забрать этот мир!',
+        winVoice: 'Тьма восторжествовала.'
       }
     ];
 
     const TOWERS = [
       {
-        id: 'safe_euclid', name: 'Сектор Евклид', subtitle: 'Новичок · 4 этажа', diffBase: 'easy', icon: '🟢',
-        desc: 'Знакомство с питомцами Фонда: от доброго SCP-999 до Скульптуры SCP-173!',
-        floors: ['scp999', 'scp3008', 'scp1471', 'scp173'], arenas: [3, 3, 0, 0]
+        id: 'pet_sector', name: 'Питомник Фонда SCP', subtitle: 'Питомцы · 6 этажей', diffBase: 'easy', icon: '🐾',
+        desc: 'Все любимые питомцы Фонда: Каплеглазики 131, Джози 529, Дракон-Улитка 111, Оригами 1762, Слайм 999 и Лиса 953!',
+        floors: ['scp131', 'scp529', 'scp111', 'scp1762', 'scp999', 'scp953'], arenas: [3, 0, 1, 4, 3, 4]
       },
       {
-        id: 'containment', name: 'Камеры Содержания', subtitle: 'Классика МК · 6 этажей', diffBase: 'normal', icon: '🟡',
-        desc: 'Маска, Чумной Доктор, 939, Скромник, Старик и Воин Авель!',
-        floors: ['scp035', 'scp049', 'scp939', 'scp096', 'scp106', 'scp076'], arenas: [0, 0, 1, 0, 2, 4]
+        id: 'safe_euclid', name: 'Сектор Евклид', subtitle: 'Классика · 6 этажей', diffBase: 'easy', icon: '🟢',
+        desc: 'ИКЕА 3008, MalO 1471, Старый ИИ 079, Щелкун 4975, Чумной Доктор 049 и Скульптура 173!',
+        floors: ['scp3008', 'scp1471', 'scp079', 'scp4975', 'scp049', 'scp173'], arenas: [3, 0, 0, 2, 0, 0]
       },
       {
-        id: 'keter_breach', name: 'Прорыв Класса КЕТЕР', subtitle: 'Мастер · 7 этажей', diffBase: 'normal', icon: '🔴',
-        desc: 'Тревога в Зоне-19! Пройди всех опаснейших Кетеров до Босса SCP-682!',
-        floors: ['scp173', 'scp049', 'scp939', 'scp035', 'scp106', 'scp076', 'scp682'], arenas: [0, 0, 1, 2, 2, 4, 1]
+        id: 'containment', name: 'Камеры Монстров', subtitle: 'Опасно · 7 этажей', diffBase: 'normal', icon: '🟡',
+        desc: 'Маска 035, Птице-Человек 3199, Сердце Тьмы 058, 939, Скромник 096, Сиреноголовый 6789 и Авель 076!',
+        floors: ['scp035', 'scp3199', 'scp058', 'scp939', 'scp096', 'scp6789', 'scp076'], arenas: [0, 1, 2, 1, 0, 2, 4]
       },
       {
-        id: 'omega_protocol', name: 'Протокол ОМЕГА · Зона-19', subtitle: 'Апокалипсис · 10 этажей', diffBase: 'hard', icon: '☢️',
-        desc: 'Все главные аномалии Фонда SCP и финальный Босс — SCP-001 Страж Врат!',
-        floors: ['scp999', 'scp3008', 'scp1471', 'scp035', 'scp049', 'scp173', 'scp096', 'scp106', 'scp682', 'scp001'],
-        arenas: [3, 3, 0, 0, 0, 1, 2, 2, 1, 4]
+        id: 'keter_breach', name: 'Прорыв Класса КЕТЕР', subtitle: 'Мастер · 8 этажей', diffBase: 'normal', icon: '🔴',
+        desc: 'Тревога в Зоне-19! 173, 049, 953, 106, 6789, 076, Ананташеша 3000 и Босс SCP-682!',
+        floors: ['scp173', 'scp049', 'scp953', 'scp106', 'scp6789', 'scp076', 'scp3000', 'scp682'], arenas: [0, 0, 4, 2, 2, 4, 1, 1]
+      },
+      {
+        id: 'omega_protocol', name: 'Протокол ОМЕГА · Боги SCP', subtitle: 'Апокалипсис · 10 этажей', diffBase: 'hard', icon: '☢️',
+        desc: 'От питомца SCP-999 и Сиреноголового до Стража Врат и главного Босса — Алого Короля!',
+        floors: ['scp999', 'scp131', 'scp079', 'scp173', 'scp096', 'scp6789', 'scp3000', 'scp682', 'scp001', 'scp_scarlet'],
+        arenas: [3, 0, 0, 0, 2, 2, 1, 1, 4, 2]
       }
     ];
 
@@ -1115,6 +1288,78 @@
         c.fillStyle = '#facc15'; c.fillRect(-46, 18, 92, 18);
         c.fillStyle = '#e5c5a6';
         c.beginPath(); c.ellipse(0, -12, 28, 34, 0, 0, Math.PI * 2); c.fill();
+      } else if (t === 'eyepod') {
+        c.fillStyle = '#ea580c';
+        c.beginPath(); c.moveTo(0, -44); c.quadraticCurveTo(42, 4, 34, 32); c.quadraticCurveTo(0, 44, -34, 32); c.quadraticCurveTo(-42, 4, 0, -44); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.arc(0, 4, 21, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#0ea5e9'; c.beginPath(); c.arc(0, 4, 12, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#09090b'; c.beginPath(); c.arc(0, 4, 6, 0, Math.PI * 2); c.fill();
+      } else if (t === 'halfcat') {
+        c.fillStyle = '#9ca3af';
+        c.beginPath(); c.moveTo(-26, -12); c.lineTo(-32, -40); c.lineTo(-8, -24); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(26, -12); c.lineTo(32, -40); c.lineTo(8, -24); c.closePath(); c.fill();
+        c.beginPath(); c.ellipse(0, 4, 32, 28, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#22c55e';
+        c.beginPath(); c.ellipse(-12, 0, 7, 6, 0, 0, Math.PI * 2); c.ellipse(12, 0, 7, 6, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#09090b'; c.fillRect(-13, -5, 2, 10); c.fillRect(11, -5, 2, 10);
+        c.fillStyle = '#f472b6'; c.beginPath(); c.arc(0, 10, 4, 0, Math.PI * 2); c.fill();
+      } else if (t === 'snaildragon') {
+        c.fillStyle = '#92400e'; c.beginPath(); c.arc(14, 10, 28, 0, Math.PI * 2); c.fill();
+        c.strokeStyle = '#fbbf24'; c.lineWidth = 3; c.beginPath(); c.arc(14, 10, 16, 0, Math.PI * 1.6); c.stroke();
+        c.fillStyle = '#16a34a'; c.beginPath(); c.ellipse(-14, 8, 22, 18, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#facc15'; c.beginPath(); c.arc(-20, 2, 5, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#f97316'; c.beginPath(); c.moveTo(-34, 10); c.lineTo(-54, 4); c.lineTo(-48, 20); c.closePath(); c.fill();
+      } else if (t === 'origami') {
+        c.fillStyle = '#dc2626';
+        c.beginPath(); c.moveTo(-48, -10); c.lineTo(-8, -28); c.lineTo(0, 24); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(48, -10); c.lineTo(8, -28); c.lineTo(0, 24); c.closePath(); c.fill();
+        c.fillStyle = '#fef3c7';
+        c.beginPath(); c.moveTo(0, -40); c.lineTo(18, 6); c.lineTo(0, 32); c.lineTo(-18, 6); c.closePath(); c.fill();
+        c.fillStyle = '#fbbf24'; c.beginPath(); c.arc(-6, -8, 3.5, 0, Math.PI * 2); c.arc(6, -8, 3.5, 0, Math.PI * 2); c.fill();
+      } else if (t === 'kitsune') {
+        c.fillStyle = '#ea580c';
+        c.beginPath(); c.moveTo(-28, -6); c.lineTo(-36, -42); c.lineTo(-6, -24); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(28, -6); c.lineTo(36, -42); c.lineTo(6, -24); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(-32, -8); c.lineTo(32, -8); c.lineTo(0, 36); c.closePath(); c.fill();
+        c.fillStyle = '#fef3c7'; c.beginPath(); c.moveTo(-18, 6); c.lineTo(18, 6); c.lineTo(0, 36); c.closePath(); c.fill();
+        c.fillStyle = '#fde047'; c.beginPath(); c.arc(-11, -4, 5, 0, Math.PI * 2); c.arc(11, -4, 5, 0, Math.PI * 2); c.fill();
+      } else if (t === 'oldai') {
+        c.fillStyle = '#475569'; c.fillRect(-40, -34, 80, 66);
+        c.fillStyle = '#052e16'; c.fillRect(-32, -26, 64, 50);
+        c.strokeStyle = '#4ade80'; c.lineWidth = 3;
+        c.strokeRect(-22, -16, 16, 12); c.strokeRect(6, -16, 16, 12);
+        c.beginPath(); c.moveTo(-20, 12); c.lineTo(20, 12); c.stroke();
+      } else if (t === 'heart') {
+        c.fillStyle = '#991b1b';
+        c.beginPath(); c.arc(-16, -8, 22, 0, Math.PI * 2); c.arc(16, -8, 22, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.moveTo(-36, -2); c.lineTo(36, -2); c.lineTo(0, 38); c.closePath(); c.fill();
+        c.strokeStyle = '#f87171'; c.lineWidth = 4;
+        c.beginPath(); c.moveTo(-18, -10); c.lineTo(0, 6); c.lineTo(18, -10); c.stroke();
+      } else if (t === 'chicken') {
+        c.fillStyle = '#e7e5e4'; c.beginPath(); c.ellipse(0, 0, 32, 38, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#18181b'; c.beginPath(); c.arc(-12, -12, 5, 0, Math.PI * 2); c.arc(12, -12, 5, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#dc2626'; c.beginPath(); c.ellipse(0, 14, 18, 12, 0, 0, Math.PI * 2); c.fill();
+      } else if (t === 'siren') {
+        c.fillStyle = '#451a03'; c.fillRect(-7, -38, 14, 80);
+        c.fillStyle = '#57534e';
+        c.beginPath(); c.moveTo(-6, -20); c.lineTo(-44, -36); c.lineTo(-44, 0); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(6, -12); c.lineTo(44, -28); c.lineTo(44, 8); c.closePath(); c.fill();
+        c.fillStyle = '#09090b'; c.fillRect(-44, -28, 8, 20); c.fillRect(36, -20, 8, 20);
+      } else if (t === 'clockbird') {
+        c.fillStyle = '#44403c'; c.beginPath(); c.ellipse(0, -6, 26, 30, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#d6d3d1'; c.beginPath(); c.moveTo(-10, 4); c.lineTo(0, 40); c.lineTo(10, 4); c.closePath(); c.fill();
+        c.fillStyle = '#f59e0b'; c.beginPath(); c.arc(-10, -10, 5, 0, Math.PI * 2); c.arc(10, -10, 5, 0, Math.PI * 2); c.fill();
+      } else if (t === 'eel') {
+        c.fillStyle = '#0f766e'; c.beginPath(); c.ellipse(0, 0, 38, 36, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#5eead4'; c.beginPath(); c.arc(-14, -12, 6, 0, Math.PI * 2); c.arc(14, -12, 6, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#042f2e'; c.beginPath(); c.ellipse(0, 14, 24, 14, 0, 0, Math.PI * 2); c.fill();
+      } else if (t === 'scarlet') {
+        c.fillStyle = '#7f1d1d'; c.beginPath(); c.ellipse(0, 4, 34, 38, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ef4444';
+        c.beginPath(); c.moveTo(-22, -20); c.lineTo(-40, -48); c.lineTo(-8, -28); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(22, -20); c.lineTo(40, -48); c.lineTo(8, -28); c.closePath(); c.fill();
+        c.fillStyle = '#fef08a';
+        for (let i = -18; i <= 18; i += 6) { c.beginPath(); c.arc(i, -4 + Math.abs(i)*0.25, 3, 0, Math.PI * 2); c.fill(); }
       } else {
         c.fillStyle = '#f59e0b';
         c.beginPath(); c.moveTo(-55, -26); c.lineTo(-10, 0); c.lineTo(-50, 26); c.closePath(); c.fill();
@@ -1128,7 +1373,7 @@
 
       c.fillStyle = 'rgba(0,0,0,0.75)';
       c.fillRect(0, 132, 160, 28);
-      c.fillStyle = cfg.subs === 'KETER' ? '#ef4444' : cfg.subs === 'APOLLYON' ? '#f59e0b' : cfg.subs === 'SAFE' ? '#4ade80' : '#facc15';
+      c.fillStyle = cfg.subs === 'KETER' ? '#ef4444' : cfg.subs === 'APOLLYON' ? '#f59e0b' : cfg.subs === 'THAUMIEL' ? '#2dd4bf' : cfg.subs === 'SAFE' ? '#4ade80' : '#facc15';
       c.font = 'bold 12px monospace';
       c.textAlign = 'center';
       c.fillText(cfg.short + ' · ' + cfg.subs, 80, 150);
@@ -1240,6 +1485,45 @@
         const rune = en(new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.018, 6, 16), accMat));
         rune.position.set(0, 0.32, 0.17);
         chest.add(rune);
+      } else if (cfg.bodyType === 'snaildragon') {
+        const shell = en(new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.11, 10, 18), secMat));
+        shell.position.set(0, 0.24, -0.24);
+        shell.rotation.y = Math.PI * 0.5;
+        chest.add(shell);
+        [-1, 1].forEach(s => {
+          const w = en(new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.14, 0.03), accMat));
+          w.position.set(s * 0.28, 0.34, -0.14);
+          w.rotation.z = s * 0.45;
+          chest.add(w);
+        });
+      } else if (cfg.bodyType === 'origami') {
+        [-1, 1].forEach(s => {
+          const w = en(new THREE.Mesh(new THREE.ConeGeometry(0.24, 0.62, 3), primMat));
+          w.position.set(s * 0.36, 0.32, -0.16);
+          w.rotation.z = -s * 1.15;
+          chest.add(w);
+        });
+      } else if (cfg.bodyType === 'kitsune') {
+        for (let i = -3; i <= 3; i++) {
+          const tail = en(new THREE.Mesh(new THREE.ConeGeometry(0.065, 0.62, 8), i % 2 === 0 ? primMat : secMat));
+          tail.position.set(i * 0.09, 0.12, -0.34);
+          tail.rotation.x = -0.85;
+          tail.rotation.z = -i * 0.22;
+          pelvis.add(tail);
+        }
+      } else if (cfg.bodyType === 'eel') {
+        for (let i = 0; i < 5; i++) {
+          const fin = en(new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.16, 0.24), accMat));
+          fin.position.set(0, 0.05 + i * 0.12, -0.22);
+          chest.add(fin);
+        }
+      } else if (cfg.bodyType === 'heart') {
+        [-1, 1].forEach(s => {
+          const t = en(new THREE.Mesh(new THREE.ConeGeometry(0.045, 0.72, 8), secMat));
+          t.position.set(s * 0.22, 0.18, -0.22);
+          t.rotation.x = -0.7; t.rotation.z = s * 0.45;
+          chest.add(t);
+        });
       }
 
       const head = new THREE.Group();
@@ -1259,6 +1543,70 @@
         paint.position.set(0, -0.02, 0.165);
         paint.rotation.z = Math.PI;
         head.add(paint);
+      } else if (cfg.bodyType === 'eyepod') {
+        const pod = en(new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.42, 18), primMat));
+        pod.position.y = 0.04;
+        head.add(pod);
+        const sclera = new THREE.Mesh(new THREE.SphereGeometry(0.11, 14, 14), new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.2 }));
+        sclera.position.set(0, -0.02, 0.15);
+        head.add(sclera);
+        const iris = new THREE.Mesh(new THREE.SphereGeometry(0.06, 12, 12), eyeMat);
+        iris.position.set(0, -0.02, 0.23);
+        head.add(iris);
+      } else if (cfg.bodyType === 'halfcat' || cfg.bodyType === 'kitsune') {
+        const catHead = en(new THREE.Mesh(new THREE.SphereGeometry(0.165, 18, 16), primMat));
+        head.add(catHead);
+        [-0.11, 0.11].forEach(x => {
+          const ear = en(new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.15, 6), primMat));
+          ear.position.set(x, 0.18, 0);
+          ear.rotation.z = x > 0 ? -0.25 : 0.25;
+          head.add(ear);
+          const eye = new THREE.Mesh(new THREE.SphereGeometry(0.028, 10, 10), eyeMat);
+          eye.position.set(x * 0.55, 0.02, 0.145);
+          head.add(eye);
+        });
+      } else if (cfg.bodyType === 'siren') {
+        const pole = en(new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.055, 0.42, 10), primMat));
+        pole.position.y = 0.08;
+        head.add(pole);
+        [-1, 1].forEach((s, idx) => {
+          const horn = en(new THREE.Mesh(new THREE.ConeGeometry(0.13, 0.28, 14, 1, true), secMat));
+          horn.position.set(s * 0.16, 0.16 - idx * 0.08, 0.04);
+          horn.rotation.z = s * Math.PI * 0.45;
+          head.add(horn);
+        });
+      } else if (cfg.bodyType === 'oldai') {
+        const crt = en(new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.26, 0.26), primMat));
+        head.add(crt);
+        const screen = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.18, 0.02), new THREE.MeshStandardMaterial({ color: 0x052e16, emissive: 0x22c55e, emissiveIntensity: 0.7 }));
+        screen.position.set(0, 0, 0.135);
+        head.add(screen);
+      } else if (cfg.bodyType === 'scarlet') {
+        const skull = en(new THREE.Mesh(new THREE.SphereGeometry(0.18, 18, 16), primMat));
+        head.add(skull);
+        [-1, 1].forEach(s => {
+          const horn = en(new THREE.Mesh(new THREE.ConeGeometry(0.055, 0.34, 8), accMat));
+          horn.position.set(s * 0.14, 0.20, 0);
+          horn.rotation.z = -s * 0.45;
+          head.add(horn);
+        });
+        for (let i = -2; i <= 2; i++) {
+          const eye = new THREE.Mesh(new THREE.SphereGeometry(0.022, 8, 8), eyeMat);
+          eye.position.set(i * 0.045, 0.03 + Math.abs(i) * 0.015, 0.165);
+          head.add(eye);
+        }
+      } else if (cfg.bodyType === 'clockbird' || cfg.bodyType === 'chicken') {
+        const skull = en(new THREE.Mesh(new THREE.SphereGeometry(0.16, 18, 14), primMat));
+        head.add(skull);
+        const beak = en(new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.22, 8), secMat));
+        beak.rotation.x = Math.PI * 0.5;
+        beak.position.set(0, -0.02, 0.20);
+        head.add(beak);
+        [-0.06, 0.06].forEach(x => {
+          const eye = new THREE.Mesh(new THREE.SphereGeometry(0.026, 10, 10), eyeMat);
+          eye.position.set(x, 0.04, 0.14);
+          head.add(eye);
+        });
       } else if (cfg.bodyType === 'shyguy') {
         const skull = en(new THREE.Mesh(new THREE.SphereGeometry(0.145, 20, 16), primMat));
         skull.scale.set(0.88, 1.28, 0.92);
@@ -2554,11 +2902,11 @@
         else if (code === 'Digit2') selectTower(1);
         else if (code === 'Digit3') selectTower(2);
         else if (code === 'Digit4') selectTower(3);
-        
+        else if (code === 'Digit5') selectTower(4);
         else if (code === 'ArrowRight' || code === 'KeyD') moveCursor(1);
         else if (code === 'ArrowLeft' || code === 'KeyA') moveCursor(-1);
-        else if (code === 'ArrowDown' || code === 'KeyS') moveCursor(6);
-        else if (code === 'ArrowUp' || code === 'KeyW') moveCursor(-6);
+        else if (code === 'ArrowDown' || code === 'KeyS') moveCursor(8);
+        else if (code === 'ArrowUp' || code === 'KeyW') moveCursor(-8);
         else if (code === 'KeyR') randomizeSelection();
         else if (code === 'Enter' || code === 'Space') launchFromSelect();
       } else if (state.screen === 'climb') {
